@@ -1,0 +1,40 @@
+import { CropConfig } from './types';
+
+export const CROPS: CropConfig[] = [
+  {
+    id: 'wheat',
+    name: '小麥',
+    harvestResourceId: 'wheat',
+    harvestAmount: 3,
+    seedCost: 4,
+    growthTimeSec: 12,
+    unlockStage: 1,
+    isLivestockFeed: true,
+    description: '生長快速且可作為雞舍飼料的基礎作物。',
+    sprite: { icon: '🌾', color: '#d4ac0d', accentColor: '#f9e79f' },
+  },
+  {
+    id: 'corn',
+    name: '玉米',
+    harvestResourceId: 'corn',
+    harvestAmount: 3,
+    seedCost: 8,
+    growthTimeSec: 18,
+    unlockStage: 1,
+    isLivestockFeed: true,
+    description: '產量穩定、乳牛偏愛的營養穀物。',
+    sprite: { icon: '🌽', color: '#f1c40f', accentColor: '#a9dfbf' },
+  },
+  {
+    id: 'pumpkin',
+    name: '南瓜',
+    harvestResourceId: 'pumpkin',
+    harvestAmount: 2,
+    seedCost: 15,
+    growthTimeSec: 26,
+    unlockStage: 2,
+    isLivestockFeed: false,
+    description: '高單價經濟作物，需升級至階段 2 解鎖。',
+    sprite: { icon: '🎃', color: '#e67e22', accentColor: '#f5b041' },
+  },
+];

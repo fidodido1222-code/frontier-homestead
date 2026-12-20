@@ -1,0 +1,43 @@
+import { LivestockConfig } from './types';
+
+export const LIVESTOCK: LivestockConfig[] = [
+  {
+    id: 'chicken',
+    name: '蛋雞',
+    requiredBuildingId: 'chicken_coop',
+    buyCost: 45,
+    maxHp: 55,
+    feedResourceIds: ['wheat', 'pasture_grass'],
+    hungerDecayPerSec: 1.1,
+    feedRestoreAmount: 65,
+    productionIntervalSec: 10,
+    primaryProduct: { resourceId: 'egg', amount: 1 },
+    bonusProduct: { resourceId: 'feather', amount: 1, chance: 0.5 },
+    unlockStage: 1,
+    threatValue: 8,
+    description: '飼養於雞舍，食用小麥或牧草，穩定產出雞蛋與羽毛。',
+    sprite: { icon: '🐔', color: '#fdfefe', accentColor: '#f5b041', spriteUrl: './assets/animal_chicken.png' },
+  },
+  {
+    id: 'cow',
+    name: '乳牛',
+    requiredBuildingId: 'cow_barn',
+    buyCost: 120,
+    maxHp: 130,
+    feedResourceIds: ['pasture_grass', 'corn'],
+    hungerDecayPerSec: 0.95,
+    feedRestoreAmount: 70,
+    productionIntervalSec: 14,
+    primaryProduct: { resourceId: 'milk', amount: 1 },
+    bonusProduct: { resourceId: 'raw_hide', amount: 1, chance: 0.35 },
+    processedOutput: {
+      inputResourceId: 'milk',
+      outputResourceId: 'cheese',
+      ratio: 2,
+    },
+    unlockStage: 1,
+    threatValue: 18,
+    description: '飼養於牛棚，食用牧草或玉米，穩定產出牛奶與生皮革，可加工為起司。',
+    sprite: { icon: '🐄', color: '#ecf0f1', accentColor: '#566573', spriteUrl: './assets/animal_cow.png' },
+  },
+];

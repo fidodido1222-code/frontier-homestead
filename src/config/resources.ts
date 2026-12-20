@@ -1,0 +1,143 @@
+import { ResourceConfig } from './types';
+
+export const RESOURCES: ResourceConfig[] = [
+  // 基礎採集資源
+  {
+    id: 'wood',
+    name: '木材',
+    category: 'material',
+    baseValue: 4,
+    description: '建造房屋、圍牆與工具修復的必備材料。',
+    sprite: { icon: '🪵', color: '#8b5a2b', accentColor: '#c48f5a' },
+  },
+  {
+    id: 'stone',
+    name: '石材',
+    category: 'material',
+    baseValue: 6,
+    description: '加固建築與石造城牆的堅固建材。',
+    sprite: { icon: '🪨', color: '#7f8c8d', accentColor: '#bdc3c7' },
+  },
+  {
+    id: 'ore',
+    name: '鐵礦石',
+    category: 'material',
+    baseValue: 14,
+    description: '強化員工裝備與高階防禦砲塔的稀有礦脈。',
+    sprite: { icon: '⛏️', color: '#5d6d7e', accentColor: '#85c1e9' },
+  },
+  {
+    id: 'wild_berry',
+    name: '野果',
+    category: 'material',
+    baseValue: 5,
+    description: '周邊林地採集的鮮甜漿果，深受村民喜愛。',
+    sprite: { icon: '🫐', color: '#6c3483', accentColor: '#bb8fce' },
+  },
+  {
+    id: 'pasture_grass',
+    name: '牧草',
+    category: 'material',
+    baseValue: 3,
+    isFeed: true,
+    description: '家畜最常食用的天然草料。',
+    sprite: { icon: '🌿', color: '#27ae60', accentColor: '#82e0aa' },
+  },
+
+  // 農作物
+  {
+    id: 'wheat',
+    name: '小麥',
+    category: 'crop',
+    baseValue: 7,
+    isFeed: true,
+    description: '快速成長的基礎作物，既可交付訂單也能作為家禽飼料。',
+    sprite: { icon: '🌾', color: '#d4ac0d', accentColor: '#f9e79f' },
+  },
+  {
+    id: 'corn',
+    name: '玉米',
+    category: 'crop',
+    baseValue: 11,
+    isFeed: true,
+    description: '飽足度高且受市場歡迎的穀物，乳牛也愛吃。',
+    sprite: { icon: '🌽', color: '#f1c40f', accentColor: '#f7dc6f' },
+  },
+  {
+    id: 'pumpkin',
+    name: '南瓜',
+    category: 'crop',
+    baseValue: 22,
+    isFeed: false,
+    description: '二階解鎖的高單價經濟作物。',
+    sprite: { icon: '🎃', color: '#d35400', accentColor: '#f39c12' },
+  },
+
+  // 畜牧產物
+  {
+    id: 'egg',
+    name: '雞蛋',
+    category: 'livestock_product',
+    baseValue: 10,
+    description: '雞舍每日產出的新鮮雞蛋，村民訂單熱門品項。',
+    sprite: { icon: '🥚', color: '#f5eef8', accentColor: '#f8c471' },
+  },
+  {
+    id: 'feather',
+    name: '羽毛',
+    category: 'livestock_product',
+    baseValue: 9,
+    description: '蛋雞產卵時的副產物，可用於製作箭矢或交易。',
+    sprite: { icon: '🪶', color: '#d6eaf8', accentColor: '#aed6f1' },
+  },
+  {
+    id: 'milk',
+    name: '牛奶',
+    category: 'livestock_product',
+    baseValue: 18,
+    description: '牛棚產出的香濃鮮奶，市集搶手貨。',
+    sprite: { icon: '🥛', color: '#ebf5fb', accentColor: '#85c1e9' },
+  },
+  {
+    id: 'raw_hide',
+    name: '生皮革',
+    category: 'livestock_product',
+    baseValue: 16,
+    description: '畜牧副產物，適合升級護具與裝備。',
+    sprite: { icon: '🟫', color: '#a04000', accentColor: '#dc7633' },
+  },
+  {
+    id: 'cheese',
+    name: '手工起司',
+    category: 'livestock_product',
+    baseValue: 34,
+    description: '牛奶進階發酵的濃郁起司，交易價值極高。',
+    sprite: { icon: '🧀', color: '#f4d03f', accentColor: '#f7dc6f' },
+  },
+
+  // 狩獵戰利品
+  {
+    id: 'pelt',
+    name: '獸皮',
+    category: 'hunt_drop',
+    baseValue: 15,
+    description: '擊退野生動物掉落的毛皮，交易價值不俗。',
+    sprite: { icon: '🧶', color: '#873600', accentColor: '#d35400' },
+  },
+  {
+    id: 'meat',
+    name: '肉塊',
+    category: 'hunt_drop',
+    baseValue: 14,
+    description: '狩獵獲得的鮮肉，村莊酒館長期收購。',
+    sprite: { icon: '🥩', color: '#c0392b', accentColor: '#f1948a' },
+  },
+  {
+    id: 'fang',
+    name: '尖牙',
+    category: 'hunt_drop',
+    baseValue: 24,
+    description: '野豬與灰狼掉落的銳利尖牙，可用來強化武器或高價出售。',
+    sprite: { icon: '🦷', color: '#eaecee', accentColor: '#aab7b8' },
+  },
+];

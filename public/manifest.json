@@ -1,0 +1,18 @@
+{
+  "name": "邊境農牧莊園 3D | Frontier Homestead",
+  "short_name": "邊境莊園3D",
+  "description": "可高度擴充的 3D 農牧業經營與防禦網頁遊戲（支援電腦、平板、手機）",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c1018",
+  "theme_color": "#0c1018",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
